@@ -1,16 +1,24 @@
-## Hi there 👋
+# tean327 
 
-<!--
-**tean327/tean327** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I study computer science in Paris.
 
-Here are some ideas to get you started:
+In my free time, I build projects around low level programming, game, and other. I'm currently learning how to create a full Http server.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Some of my projects are opensource, and some are private !
+
+My next goal is to learn hardware and assembly.
+My current big project is a full game engine written in C++ and OpenGL
+
+## Stack
+
+![C++](https://img.shields.io/badge/-C++-blue?style=flat-square&logo=cplusplus&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+
+
+## Elsewhere
+
+[![LinkedIn](https://img.shields.io/badge/@EtanGrimault-000000?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/etan-grimault)
+
+[![Email](https://img.shields.io/badge/latte.pro%40tutamail.com-E0001B?style=flat-square)](mailto:e.grimaultmartinez@gmail.com)
