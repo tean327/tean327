@@ -19,6 +19,6 @@ My current big project is a full game engine written in C++ and OpenGL
 
 ## Elsewhere
 
-[![LinkedIn](https://img.shields.io/badge/@EtanGrimault-000000?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/etan-grimault)
+[![LinkedIn](https://img.shields.io/badge/@EtanGrimault-000000?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/etan-grimault-martinez-973083386/)
 
 [![Email](https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:e.grimaultmartinez@gmail.com)
