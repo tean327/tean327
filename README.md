@@ -1,11 +1,11 @@
 <p align="center">
   <a href="https://github.com/tean327">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=858&text=Hello!%20I'm%20Etan%20GRIMAULT" alt="Hello! I&#39;m Etan GRIMAULT" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=f43f5e&fontSize=54&height=90&width=858&text=Hello!%20I'm%20Etan%20GRIMAULT" alt="Hello! I&#39;m Etan GRIMAULT" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=ff9bce&center=true&vCenter=true&width=900&height=44&lines=I%20study%20computer%20science%20in%20Paris.%20%20In%20my%20free%20time%2C%20I%20build%20projects%20around%20low%20level%20programming%2C%20game%2C%20and%20other.%20I'm%20currently%20learning%20how%20to%20create%20a%20full%20Http%20server.;Some%20of%20my%20projects%20are%20opensource%2C%20and%20some%20are%20private%20!%20%20My%20next%20goal%20is%20to%20learn%20hardware%20and%20assembly.%20My%20current%20big%20project%20is%20a%20full%20game%20engine%20written%20in%20C%2B%2B%20and%20OpenGL" alt="Typing headlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=ff9bce&center=true&vCenter=true&width=900&height=44&lines=I%20study%20computer%20science%20in%20Paris.;In%20my%20free%20time%2C%20I%20build%20projects%20around%20low%20level%20programming%2C%20game%2C%20and%20other." alt="Typing headlines" />
 </p>
 
 ### 🚀 About Me
@@ -52,14 +52,8 @@ My current big project is a full game engine written in C++ and OpenGL
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=tean327&show_icons=true&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=tean327&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
-</p>
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=tean327&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=tean327&show_icons=true&theme=tokyonight&title_color=f43f5e&icon_color=f43f5e&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=tean327&layout=compact&theme=tokyonight&title_color=f43f5e&icon_color=f43f5e&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
 </p>
 
 ### 💭 Dev Quote
